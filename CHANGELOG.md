@@ -2,6 +2,12 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## 1.0.2 — 2026-12-23
+
+### 修复
+
+- 给 `icon.svg` 增加明确的 128×128 尺寸，修复 GitHub 和 DSH 插件详情 README 中图标被按整栏宽度放大的问题。
+
 ## 1.0.1 — 2026-12-23
 
 ### 变更
