@@ -66,11 +66,11 @@
       "versions": [
         {
           "version": "1.0.2",
-          "publishTimestamp": 1798036812,
+          "publishTimestamp": 1798037012,
           "source": {
             "type": "git",
             "url": "https://github.com/342652538-bot/projectx-output-folders.git",
-            "commit": "099ea5c64899baefa065968c8e63958692a5bb3f"
+            "commit": "309d82d79b321e6b5f76c5fe006a2203f00bca65"
           },
           "engines": {
             "dsh": "^0.3.0-rc.4"
