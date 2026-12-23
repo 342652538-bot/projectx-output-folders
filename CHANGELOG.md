@@ -2,6 +2,12 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## 1.0.1 — 2026-12-23
+
+### 变更
+
+- 插件展示名统一加上 `dsh-` 前缀：**dsh-ProjectX 日期输出夹 / dsh-ProjectX Output Folders**（npm 包名与功能不变）。
+
 ## 1.0.0 — 2026-12-22
 
 首个可分发版本（MIT）。

@@ -1,5 +1,5 @@
 /**
- * ProjectX 日期输出夹 — browser configuration page.
+ * dsh-ProjectX 日期输出夹 — browser configuration page.
  *
  * This file is loaded directly by DSH's module loader (no build step). It uses
  * the page's owner-provided ConfigForm snapshot and atomic mutate operation;
@@ -38,7 +38,7 @@
         failed: 'Could not save: {message}',
         invalid: 'Enter an absolute Windows path, for example E:\\AI work, or leave the field empty.',
         loading: 'Loading settings…',
-        unavailable: 'This setting is currently unavailable. Make sure ProjectX Output Folders is enabled, then reopen this page.',
+        unavailable: 'This setting is currently unavailable. Make sure dsh-ProjectX Output Folders is enabled, then reopen this page.',
         readOnly: 'This setting is read-only in the current profile.',
         overridden: 'Saved setting',
         delivery: 'Deliverables are published by the deliver_output tool. It copies only the files or folders you select from the workspace, leaving the originals in place.',
@@ -62,7 +62,7 @@
         failed: '保存失败：{message}',
         invalid: '请输入 Windows 绝对路径（例如 E:\\AI work），或留空关闭自动建夹。',
         loading: '正在读取设置…',
-        unavailable: '当前无法使用这项设置。请确认“ProjectX 日期输出夹”已启用，然后重新打开本页。',
+        unavailable: '当前无法使用这项设置。请确认“dsh-ProjectX 日期输出夹”已启用，然后重新打开本页。',
         readOnly: '当前配置方案下该设置为只读。',
         overridden: '已保存设置',
         delivery: '成品通过 deliver_output 工具发布：它只复制你从工作区选中的文件或文件夹，原文件留在原处。',

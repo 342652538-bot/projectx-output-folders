@@ -84,20 +84,20 @@ const decodedBytes = Math.floor(iconData.split(',')[1].length / 4) * 3 - (iconDa
 if (decodedBytes > 32 * 1024) throw new Error('icon.svg 超过市场索引内联图标 32 KiB 上限')
 
 const en = {
-  title: 'ProjectX Output Folders',
+  title: 'dsh-ProjectX Output Folders',
   description: 'Gives each new conversation its own dated projectX folder for finished files, while history, scripts and tests stay in the original workspace.',
 }
 const zh = {
-  title: 'ProjectX 日期输出夹',
+  title: 'dsh-ProjectX 日期输出夹',
   description: '每个新对话有自己的日期+projectX 成品目录，对话记录、脚本和测试仍留在原工作区。',
 }
 
 const index = {
   format: 1,
-  title: { en: 'ProjectX Output Folders', zh: 'ProjectX 日期输出夹' },
+  title: { en: 'dsh-ProjectX Output Folders', zh: 'dsh-ProjectX 日期输出夹' },
   description: {
-    en: 'Self-hosted plugin index for ProjectX Output Folders.',
-    zh: 'ProjectX 日期输出夹的自建插件索引。',
+    en: 'Self-hosted plugin index for dsh-ProjectX Output Folders.',
+    zh: 'dsh-ProjectX 日期输出夹的自建插件索引。',
   },
   metadata: {
     categories: {

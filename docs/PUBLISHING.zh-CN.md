@@ -36,7 +36,7 @@
 git init
 git branch -M main
 git add .
-git commit -m "chore: release ProjectX Output Folders 1.0.0"
+git commit -m "chore: release dsh-ProjectX Output Folders 1.0.0"
 git remote add origin https://github.com/342652538-bot/projectx-output-folders.git
 git push -u origin main
 ```
@@ -74,7 +74,7 @@ git push
 ```json
 {
   "format": 1,
-  "title": { "en": "ProjectX Output Folders", "zh": "ProjectX 日期输出夹" },
+  "title": { "en": "dsh-ProjectX Output Folders", "zh": "dsh-ProjectX 日期输出夹" },
   "plugins": [
     {
       "name": "dsh-projectx-output-folders",
@@ -101,8 +101,8 @@ git push
 1. DSH 打开「插件」。如果侧栏还没有「发现」标签，先在实验性插件里启用「自定义插件索引」。
 2. 进入「发现」→「索引源」→ 添加索引源。
 3. 粘贴索引仓库地址 `https://github.com/342652538-bot/projectx-output-folders`（DSH 读取默认分支的 `index.json`），保存并选中它。
-4. 搜索 **ProjectX 日期输出夹 / ProjectX Output Folders**，在详情中选择 1.0.0，确认安装并启用。
-5. 在「插件 → 已安装 → ProjectX 日期输出夹」填写成品根目录并保存，然后新建普通对话发送第一条消息验证。
+4. 搜索 **dsh-ProjectX 日期输出夹 / dsh-ProjectX Output Folders**，在详情中选择 1.0.0，确认安装并启用。
+5. 在「插件 → 已安装 → dsh-ProjectX 日期输出夹」填写成品根目录并保存，然后新建普通对话发送第一条消息验证。
 
 这是**自建索引**：不依赖 DSH 官方审核或社区索引收录，全球只要添加该索引源的 DSH 用户都能安装。以后若希望进入第三方社区索引，再向对应索引仓库提交 PR/申请；界面与索引格式相同，但收录由对方决定。
 

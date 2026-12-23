@@ -1,16 +1,16 @@
-# ProjectX 日期输出夹
+# dsh-ProjectX 日期输出夹
 
 [English](#english) · [发布与自建索引](docs/PUBLISHING.zh-CN.md) · [更新记录](CHANGELOG.md)
 
 每个新对话专属一个 `日期 + projectX` 成品文件夹，而对话记录、代码、脚本和中间测试仍留在原工作区。适用于 DeepSeek Harness 0.3.x 的桌面端（当前仅支持 Windows）。
 
-![ProjectX 日期输出夹图标](icon.svg)
+![dsh-ProjectX 日期输出夹图标](icon.svg)
 
 > 约定：`X` 是当天的顺序号，从 1 开始。例如 2026-12-22 当天第一、第二个对话分别对应 `20261222project1`、`20261222project2`。
 
 ## 功能
 
-- **目录由根设置决定。** 安装后先到「插件 → ProjectX 日期输出夹」填写成品根目录，例如 `E:\AI work`。根目录默认留空，留空时不会建目录，也不会猜测或使用默认路径。
+- **目录由根设置决定。** 安装后先到「插件 → dsh-ProjectX 日期输出夹」填写成品根目录，例如 `E:\AI work`。根目录默认留空，留空时不会建目录，也不会猜测或使用默认路径。
 - **懒分配。** 新普通对话的首条消息到来时才创建当天 `YYYYMMDDprojectN` 文件夹；只点击“新会话”不会留下空目录。旧版已经存在的空会话在首条消息到来时也会补分配。
 - **独立编号。** 序号按日期和根目录分别计算，取当天已有最大编号加一；删除旧输出目录后不会复用它的编号（记录会被保留）。
 - **对话仍在原工作区。** 插件不会切换会话的 `workingDirectory`；会话历史、脚本、依赖、测试和其他中间文件仍归原工作区管理。一个对话只对应一个成品目录。
@@ -26,7 +26,7 @@
 
 1. 仓库维护者先按 [发布与自建索引](docs/PUBLISHING.zh-CN.md) 推送代码、生成 `index.json` 并推到 GitHub。
 2. 在 DSH 打开「插件 → 发现」（如没有该标签，先在实验性插件中启用「自定义插件索引」），在索引源中添加仓库地址 `https://github.com/342652538-bot/projectx-output-folders`。
-3. 在发现页找到 **ProjectX 日期输出夹 / ProjectX Output Folders**，安装后启用。
+3. 在发现页找到 **dsh-ProjectX 日期输出夹 / dsh-ProjectX Output Folders**，安装后启用。
 
 ### 直接从 Git 安装
 
@@ -40,7 +40,7 @@ git+https://github.com/342652538-bot/projectx-output-folders.git#a83cea72d0b6a06
 
 ### 从源码本地使用
 
-需要 DSH 0.3.0-rc.4 或兼容的 0.3.x、以及可用的包管理器（开发时使用 pnpm / npm 安装开发依赖）。本仓库是 DSH 组合包，不是独立可执行文件。安装到 DSH profile 后，在插件页打开 **ProjectX 日期输出夹**，填写成品根目录并保存。
+需要 DSH 0.3.0-rc.4 或兼容的 0.3.x、以及可用的包管理器（开发时使用 pnpm / npm 安装开发依赖）。本仓库是 DSH 组合包，不是独立可执行文件。安装到 DSH profile 后，在插件页打开 **dsh-ProjectX 日期输出夹**，填写成品根目录并保存。
 
 > 升级自未正式发布的 `dsh-date-project-output@0.1.0` 时，先停用旧包并安装 `dsh-projectx-output-folders`。包名、Host 插件 id 已更改；持久化域仍为 `date_project_output`，已有会话与目录映射继续有效。
 
@@ -130,7 +130,7 @@ node scripts/verify-release.mjs --skip-tests
 
 ## English
 
-ProjectX Output Folders gives each new conversation its own dated output folder (`YYYYMMDDprojectN`, numbered per day and per configured root) while sessions, scripts, tests and intermediate files stay in the original workspace. Configure the root in the plugin page, send the first message, and let the model copy finished files or folders with the `deliver_output` tool. Files are copied, never moved; existing files are not overwritten unless explicitly requested. The plugin is Windows-only and requires DeepSeek Harness 0.3.x. It makes no network calls or model requests. Licensed under MIT.
+dsh-ProjectX Output Folders gives each new conversation its own dated output folder (`YYYYMMDDprojectN`, numbered per day and per configured root) while sessions, scripts, tests and intermediate files stay in the original workspace. Configure the root in the plugin page, send the first message, and let the model copy finished files or folders with the `deliver_output` tool. Files are copied, never moved; existing files are not overwritten unless explicitly requested. The plugin is Windows-only and requires DeepSeek Harness 0.3.x. It makes no network calls or model requests. Licensed under MIT.
 
 ## License
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Release checks for the ProjectX Output Folders repository.
+ * Release checks for the dsh-ProjectX Output Folders repository.
  *
  * Usage:
  *   node scripts/verify-release.mjs                  # package + tests

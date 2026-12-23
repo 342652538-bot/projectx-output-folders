@@ -257,7 +257,7 @@ export function apply(ctx, config = {}) {
     return withAllocationLock(async () => {
       const rawRoot = configuredRoot(config)
       if (!rawRoot) {
-        throw new Error('尚未配置核心输出文件夹的根目录。请打开「插件」→「ProjectX 日期输出夹」，填写根目录（例如 E:\\AI work）后再发送消息。')
+        throw new Error('尚未配置核心输出文件夹的根目录。请打开「插件」→「dsh-ProjectX 日期输出夹」，填写根目录（例如 E:\\AI work）后再发送消息。')
       }
       if (!path.isAbsolute(rawRoot)) {
         throw new Error('核心输出文件夹的根目录必须是绝对路径，例如 E:\\AI work。请在插件设置中修改。')
