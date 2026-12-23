@@ -1,0 +1,72 @@
+{
+  "name": "dsh-projectx-output-folders",
+  "version": "1.0.0",
+  "description": "ProjectX 日期输出夹：为每个新的顶层对话分配独立的 YYYYMMDDprojectX 核心输出目录，并通过 deliver_output 发布最终成品。ProjectX output folders for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "ProjectX contributors",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/342652538-bot/projectx-output-folders"
+  },
+  "homepage": "https://github.com/342652538-bot/projectx-output-folders#readme",
+  "bugs": {
+    "url": "https://github.com/342652538-bot/projectx-output-folders/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "project-management",
+    "output-folders",
+    "deliverables"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "icon.svg",
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "docs",
+    "scripts",
+    "CHANGELOG.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "build:index": "node scripts/build-index.mjs",
+    "verify:release": "node scripts/verify-release.mjs"
+  },
+  "devDependencies": {
+    "@deepseek-ai/schemastery": "^3.19.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1 || ^3.20.0-alpha.1"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ],
+      "platform": "web"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "ProjectX Output Folders",
+    "description": "Gives each new conversation its own dated projectX folder for finished files,\nwhile history, scripts and tests stay in the original workspace."
+  }
+}
