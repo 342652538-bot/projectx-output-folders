@@ -33,7 +33,7 @@
 DSH 支持组合包的精确 Git spec。发布后可以使用：
 
 ```text
-git+https://github.com/342652538-bot/projectx-output-folders.git#<完整 40 位提交哈希>
+git+https://github.com/342652538-bot/projectx-output-folders.git#a83cea72d0b6a0640dbcd095a5abf00844a8be22
 ```
 
 `index.json` 里的安装条目已经包含这个固定到提交的 spec；不需要自己拼。

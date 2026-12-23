@@ -1,0 +1,82 @@
+{
+  "format": 1,
+  "title": {
+    "en": "ProjectX Output Folders",
+    "zh": "ProjectX 日期输出夹"
+  },
+  "description": {
+    "en": "Self-hosted plugin index for ProjectX Output Folders.",
+    "zh": "ProjectX 日期输出夹的自建插件索引。"
+  },
+  "metadata": {
+    "categories": {
+      "productivity": {
+        "title": {
+          "en": "Productivity",
+          "zh": "效率"
+        }
+      }
+    },
+    "labels": {
+      "windows": {
+        "title": {
+          "en": "Windows",
+          "zh": "Windows"
+        }
+      },
+      "output-folders": {
+        "title": {
+          "en": "Output folders",
+          "zh": "输出文件夹"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-projectx-output-folders",
+      "title": {
+        "en": "ProjectX Output Folders",
+        "zh": "ProjectX 日期输出夹"
+      },
+      "description": {
+        "en": "Gives each new conversation its own dated projectX folder for finished files, while history, scripts and tests stay in the original workspace.",
+        "zh": "每个新对话有自己的日期+projectX 成品目录，对话记录、脚本和测试仍留在原工作区。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4IiByb2xlPSJpbWciIGFyaWEtbGFiZWw9IlByb2plY3RYIE91dHB1dCBGb2xkZXJzIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIxNCIgeTE9IjEwIiB4Mj0iMTE0IiB5Mj0iMTIwIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzI1NjNFQiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNTUiIHN0b3AtY29sb3I9IiM0RjQ2RTUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjN0MzQUVEIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJwYXBlciIgeDE9IjQxIiB5MT0iNDgiIHgyPSI4OCIgeTI9IjEwMiIgZ3JhZGllbnRVbml0cz0idXNlclNwYWNlT25Vc2UiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiNGRkZGRkYiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjREJFQUZFIi8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGZpbHRlciBpZD0ic2hhZG93IiB4PSItMjAlIiB5PSItMjAlIiB3aWR0aD0iMTQwJSIgaGVpZ2h0PSIxNTAlIj4KICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjQiIHN0ZERldmlhdGlvbj0iNSIgZmxvb2QtY29sb3I9IiMxRTFCNEIiIGZsb29kLW9wYWNpdHk9IjAuMjgiLz4KICAgIDwvZmlsdGVyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjMwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxjaXJjbGUgY3g9IjEwNyIgY3k9IjIyIiByPSIyNiIgZmlsbD0iI0ZGRkZGRiIgZmlsbC1vcGFjaXR5PSIwLjA4Ii8+CiAgPGNpcmNsZSBjeD0iMjAiIGN5PSIxMTIiIHI9IjMwIiBmaWxsPSIjRkZGRkZGIiBmaWxsLW9wYWNpdHk9IjAuMDYiLz4KICA8ZyBmaWx0ZXI9InVybCgjc2hhZG93KSI+CiAgICA8cGF0aCBkPSJNMjUgNDNjMC01IDQtOSA5LTloMjBjMyAwIDYgMS41IDggNGw1IDZoMjdjNSAwIDkgNCA5IDl2MzljMCA1LTQgOS05IDlIMzRjLTUgMC05LTQtOS05VjQzWiIgZmlsbD0iI0ZERTY4QSIvPgogICAgPHBhdGggZD0iTTI1IDU1YzAtNCAzLTcgNy03aDU2YzQgMCA3IDMgNyA3djM1YzAgNS00IDktOSA5SDM0Yy01IDAtOS00LTktOVY1NVoiIGZpbGw9IiNGRkZGRkYiIGZpbGwtb3BhY2l0eT0iMC45NiIvPgogICAgPHJlY3QgeD0iNDMiIHk9IjU5IiB3aWR0aD0iMzQiIGhlaWdodD0iOCIgcng9IjQiIGZpbGw9IiM4MThDRjgiLz4KICAgIDxyZWN0IHg9IjQzIiB5PSI3NSIgd2lkdGg9IjIwIiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNBNUI0RkMiLz4KICAgIDxyZWN0IHg9IjQzIiB5PSI4OCIgd2lkdGg9IjM3IiBoZWlnaHQ9IjciIHJ4PSIzLjUiIGZpbGw9IiNDN0QyRkUiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODQgMTgpIj4KICAgIDxyZWN0IHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgcng9IjEwIiBmaWxsPSIjRkZGRkZGIi8+CiAgICA8cGF0aCBkPSJNMTYgNnYyME02IDE2aDIwIiBzdHJva2U9IiM0RjQ2RTUiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgo8L3N2Zz4K",
+      "author": "ProjectX contributors",
+      "homepage": "https://github.com/342652538-bot/projectx-output-folders",
+      "repository": {
+        "url": "https://github.com/342652538-bot/projectx-output-folders"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "dsh-plugin",
+          "output-folders",
+          "project-folders",
+          "deliverables",
+          "windows"
+        ],
+        "labels": [
+          "windows",
+          "output-folders"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798035004,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/342652538-bot/projectx-output-folders.git",
+            "commit": "a83cea72d0b6a0640dbcd095a5abf00844a8be22"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        }
+      ]
+    }
+  ]
+}
