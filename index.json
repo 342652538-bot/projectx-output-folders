@@ -1,12 +1,12 @@
 {
   "format": 1,
   "title": {
-    "en": "ProjectX Output Folders",
-    "zh": "ProjectX 日期输出夹"
+    "en": "dsh-ProjectX Output Folders",
+    "zh": "dsh-ProjectX 日期输出夹"
   },
   "description": {
-    "en": "Self-hosted plugin index for ProjectX Output Folders.",
-    "zh": "ProjectX 日期输出夹的自建插件索引。"
+    "en": "Self-hosted plugin index for dsh-ProjectX Output Folders.",
+    "zh": "dsh-ProjectX 日期输出夹的自建插件索引。"
   },
   "metadata": {
     "categories": {
@@ -36,8 +36,8 @@
     {
       "name": "dsh-projectx-output-folders",
       "title": {
-        "en": "ProjectX Output Folders",
-        "zh": "ProjectX 日期输出夹"
+        "en": "dsh-ProjectX Output Folders",
+        "zh": "dsh-ProjectX 日期输出夹"
       },
       "description": {
         "en": "Gives each new conversation its own dated projectX folder for finished files, while history, scripts and tests stay in the original workspace.",
@@ -64,6 +64,18 @@
         ]
       },
       "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1798035469,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/342652538-bot/projectx-output-folders.git",
+            "commit": "b54d6320689706bbb5997a03940b50415ac5364b"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.4"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1798035004,
