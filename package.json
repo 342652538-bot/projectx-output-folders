@@ -1,6 +1,6 @@
 {
   "name": "dsh-projectx-output-folders",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "dsh-ProjectX 日期输出夹：为每个新的顶层对话分配独立的 YYYYMMDDprojectX 核心输出目录，并通过 deliver_output 发布最终成品。dsh-ProjectX output folders for DeepSeek Harness.",
   "license": "MIT",
   "author": "ProjectX contributors",
@@ -54,7 +54,7 @@
     "@deepseek-ai/schemastery": "^3.18.1 || ^3.20.0-alpha.1"
   },
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": "^0.4.0-rc.1"
   },
   "dsh": {
     "bundle": {

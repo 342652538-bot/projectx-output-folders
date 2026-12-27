@@ -2,6 +2,12 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/lang/zh-CN/)。
 
+## 1.0.3 — 2026-12-27
+
+### 变更
+
+- 适配 DeepSeek Harness 0.4.0-rc.1：`engines.dsh` 更新为 `^0.4.0-rc.1`，同步更新安装与兼容性文档。既有成品目录映射和配置继续保留。
+
 ## 1.0.2 — 2026-12-23
 
 ### 修复
